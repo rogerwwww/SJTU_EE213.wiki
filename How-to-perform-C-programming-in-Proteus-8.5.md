@@ -15,6 +15,14 @@ Let us assume that you are half way through a project using assembly language. Y
 As a result, you should make a copy of your project file(for Proteus 8.5 or above codes are included in it) or maybe simply your assembly source code(they will be discarded later).
 
 # Install Digital Mars C
-Digital Mars C is the compiler needed for performing C programming.
+Digital Mars C is the compiler needed for C programming. It is usually not installed with Proteus, so you should download and install it yourself. You will be able to check the installation status of Digital Mars C and install it by following the steps:
+
+Firstly, switch to "Source Code" tab. Click "System" on your tool bar, and select "System Configurations"
+
+Scroll down and find Digital Mars C. If there is a directory after "Digital Mars C", it means that the compiler has been already installed.
+
+If the directory is blank, you should install the compiler yourself. You may download the Digital Mars C and install it automatically by clicking "download".
+
+If that fails, you may download the compiler yourself on your disk and point the directory manually to the folder.
 
 _to be continued_
