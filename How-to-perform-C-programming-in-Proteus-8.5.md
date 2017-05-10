@@ -40,8 +40,8 @@ When you see "New Firmware Project" window, select "Family-8086, Controller-8086
 You can put your code in _main.c_, or add other .asm or .c or .h files like you always do in other projects.
 
 Here is some tips for beginners:
-1. You can write any assembly code in a .c file like
-```c
+1. You can write any assembly code in a .c file like this:
+```assembly
 __asm
     {
         MOV AX, 01h
@@ -49,8 +49,14 @@ __asm
     }
 ```
 
-2. For I/O purpose, you should write the code in assembly language. For other things like memory operation and algorithm calculation, writing them in c is much more convenient.
+2. In Digital Mars C, it seems that binary numbers are not supported. You may write decimals normally, or hex as 0xFF or 0FFh
 
-3. Any variables declared in c can be accessed directly in assembly.
+2. For I/O purpose, you should write the code in assembly language. For other things like loops, conditions and algorithms, writing them in C is much more convenient.,
+
+3. Two very useful variable types:
+    * unsigned int - 16 bytes, regarded as WORD
+    * unsigned char - 8 bytes, regarded as BYTE
+
+3. Any variables declared in C can be accessed directly in assembly.
 
 4. For examples, you can refer to lab3 in this project. What's more, Proteus offers a sample project for you, and it includes more functions than my lab3. To open the sample project, go "File"->"Open sample project"->"VSM for 8086" in Category->"8-86 Demo Board"
