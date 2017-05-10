@@ -59,4 +59,4 @@ __asm
 
 3. Any variables declared in C can be accessed directly in assembly.
 
-4. For examples, you can refer to lab3 in this project. What's more, Proteus offers a sample project for you, and it includes more functions than my lab3. To open the sample project, go "File"->"Open sample project"->"VSM for 8086" in Category->"8-86 Demo Board"
+4. For examples, you can refer to lab3 in this project. What's more, Proteus offers a sample project for you, and it includes more functions than my lab3. To open the sample project, go "File"->"Open sample project"->"VSM for 8086" in Category->"8086 Demo Board"
